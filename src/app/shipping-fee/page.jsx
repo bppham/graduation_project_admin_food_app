@@ -105,7 +105,7 @@ const Page = () => {
       setShippingFees((prev) => prev.filter((item) => item._id !== id));
     } catch (error) {
       console.error("Lỗi khi xóa phí vận chuyển:", error);
-      toast.error(error.data.errorMessage || "Lỗi xóa phí vận chuyển");
+      toast.error(getErrorMessage(error.errorCode) || "Lỗi xóa phí vận chuyển");
     } finally {
     }
   };

@@ -52,7 +52,7 @@ const page = () => {
           <p className="text-2xl">{totals.stores}</p>
         </div>
         <div className="bg-green-500 text-white shadow rounded p-4 text-center">
-          <h3 className="font-bold">Cửa hàng</h3>
+          <h3 className="font-bold">Món ăn</h3>
           <p className="text-2xl">{totals.dishes}</p>
         </div>
         <div className="bg-red-500 text-white shadow rounded p-4 text-center">

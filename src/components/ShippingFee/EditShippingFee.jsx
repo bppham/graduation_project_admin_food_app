@@ -10,8 +10,8 @@ const EditShippingFee = ({ shippingFeeData, onClose, onSubmit }) => {
     if (shippingFeeData) {
       setFormData({
         _id: shippingFeeData._id,
-        fromDistance: shippingFeeData.fromDistance || "",
-        feePerKm: shippingFeeData.feePerKm || "",
+        fromDistance: shippingFeeData.fromDistance ?? "",
+        feePerKm: shippingFeeData.feePerKm ?? "",
       });
     }
   }, [shippingFeeData]);
@@ -35,10 +35,10 @@ const EditShippingFee = ({ shippingFeeData, onClose, onSubmit }) => {
       return;
     }
 
-    if (fromDistance <= 0) {
-      alert("Mức vận chuyển phải lớn hơn 0!");
-      return;
-    }
+    // if (fromDistance <= 0) {
+    //   alert("Mức vận chuyển phải lớn hơn 0!");
+    //   return;
+    // }
 
     if (feePerKm < 0) {
       alert("Phí vận chuyển không được là số âm!");
@@ -70,7 +70,7 @@ const EditShippingFee = ({ shippingFeeData, onClose, onSubmit }) => {
                 className="border-solid border border-gray-300 rounded-lg w-full p-2 focus:ring-2 focus:ring-blue-400 outline-none"
                 placeholder="Nhập mức vận chuyển"
                 required
-                min={1}
+                min={0}
               />
             </div>
 
