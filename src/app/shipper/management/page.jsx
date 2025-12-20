@@ -176,10 +176,10 @@ const Page = () => {
                         : "Khác"}
                     </td>
                     <td className="px-6 py-4 whitespace-nowrap">
-                      {shipper?.vehicleId?.vehicleType}
+                      {shipper?.vehicle?.vehicleType}
                     </td>
                     <td className="px-6 py-4 whitespace-nowrap">
-                      {shipper?.vehicleId?.vehicleNumber}
+                      {shipper?.vehicle?.vehicleNumber}
                     </td>
                     <td className="px-6 py-4 whitespace-nowrap flex gap-4 items-center">
                       {/* Khóa / Mở khóa */}
