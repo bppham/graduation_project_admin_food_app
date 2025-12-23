@@ -40,6 +40,18 @@ const sidebarData = [
         icon: "/assets/admin-icons/homeless.png",
         roles: ["SUPER_ADMIN", "STORE_MANAGER", "CHIEF_MANAGER"],
       },
+      {
+        label: "Các lý do",
+        href: "/store/reason",
+        icon: "/assets/admin-icons/reason.png",
+        roles: ["SUPER_ADMIN", "STORE_MANAGER", "CHIEF_MANAGER"],
+      },
+      {
+        label: "Các báo cáo",
+        href: "/store/report",
+        icon: "/assets/admin-icons/report.png",
+        roles: ["SUPER_ADMIN", "STORE_MANAGER", "CHIEF_MANAGER"],
+      },
     ],
   },
   {
